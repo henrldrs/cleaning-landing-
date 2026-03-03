@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Preview Launcher</title>
+  <style>
+    body { font-family: Inter, Arial, sans-serif; margin: 40px; background: #f8fafc; color: #1f2a37; }
+    .card { max-width: 680px; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 24px; box-shadow: 0 6px 20px rgba(0,0,0,.06); }
+    .btn { display: inline-block; margin-top: 12px; padding: 10px 14px; border-radius: 10px; text-decoration: none; background: #4A6FA5; color: #fff; font-weight: 600; }
+    code { background: #eef2f7; padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Aperçu du site</h1>
+    <p>Ouvre la preview locale du site via ce lien :</p>
+    <p><a href="http://localhost:3000" target="_blank" rel="noreferrer">http://localhost:3000</a></p>
+    <a class="btn" href="http://localhost:3000" target="_blank" rel="noreferrer">Ouvrir la preview</a>
+    <p style="margin-top:16px;font-size:14px;color:#4b5563;">
+      Important : garde le serveur Next.js actif avec <code>npm run dev</code> dans le dossier <code>cleaning-landing</code>.
+    </p>
+  </div>
+</body>
+</html>
